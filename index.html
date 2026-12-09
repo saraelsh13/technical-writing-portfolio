@@ -3,309 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Technical writing portfolio of Sara Elsharawy. API documentation, enterprise AI, developer experience, and editorial leadership.">
-<title>Sara Elsharawy | Technical Writing Portfolio</title>
-<style>
-:root{color-scheme:light;--paper:#f9f8f3;--white:#fff;--ink:#192620;--muted:#44574e;--accent:#12604d;--warm:#dff0df;--line:#ccd7cd;--display:Georgia,"Times New Roman",serif;--text:system-ui,-apple-system,sans-serif}
-*{box-sizing:border-box}
-html{scroll-padding-top:1.5rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--text)}
-a{color:var(--accent);text-underline-offset:.22em}
-a:hover{text-decoration-thickness:.14em}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
-.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);background:white;padding:.5rem;z-index:2}
-.skip:focus{transform:none}
-.wrap{width:min(1120px,calc(100% - 3rem));margin-inline:auto}
-.site-header{border-bottom:1px solid var(--line)}
-.site-header .wrap,.footer .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap;padding-block:1rem}
-.brand{font-weight:720;color:var(--ink);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
-nav a{font-weight:600;font-size:.9rem}
-.hero{padding:clamp(3rem,8vw,7rem) 0 3.5rem;background:linear-gradient(112deg,var(--paper) 44%,#eaf3e7 100%);border-bottom:1px solid var(--line)}
-h1,h2,h3{line-height:1.15;margin:0;font-family:var(--display);font-weight:normal;letter-spacing:-.025em}
-h1{font-size:clamp(2.8rem,7vw,5.6rem);max-width:10ch}
-h2{font-size:clamp(2rem,4vw,3.35rem)}
-h3{font-size:clamp(1.5rem,2.8vw,2.1rem)}
-p{margin:.75rem 0 0}
-.intro{max-width:48ch;font-size:clamp(1.05rem,2vw,1.25rem);color:var(--muted)}
-main section.wrap{padding-block:3rem}
-.section-title{margin-bottom:1.25rem}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-.card{background:var(--white);border:1px solid var(--line);padding:clamp(1.15rem,3vw,2rem);display:flex;flex-direction:column;gap:.6rem;border-radius:.65rem;min-width:0}
-.card p{margin:0}
-.card .tags{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.015em}
-.card p:not(.tags){color:var(--muted)}
-.card .link{margin-top:auto;padding-top:.25rem;font-weight:650}
-.case-body{max-width:75ch}
-.feature-case{background:var(--white);border:1px solid var(--line);border-radius:.65rem;padding:clamp(1.25rem,4vw,2.75rem)}
-.feature-case h3{margin-top:1.6rem}
-.feature-case .byline{color:var(--accent);font-weight:690;font-size:.85rem;margin:0 0 .45rem}
-.feature-case ul,.feature-case ol{padding-left:1.3rem}
-.feature-case li{margin:.42rem 0}
-.feature-case pre{border-radius:.4rem;background:#1c2e27;color:#fff;padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere}
-.feature-case table{border-collapse:collapse;width:100%;margin-top:.8rem;font-size:.94rem}
-.feature-case th,.feature-case td{border-bottom:1px solid var(--line);padding:.65rem .45rem;text-align:left;vertical-align:top}
-.feature-case th:first-child{width:29%}
-.hero-link{display:inline-block;margin-top:1rem;font-weight:720}
-.case{background:var(--white);border:1px solid var(--line);border-radius:.65rem;margin:0 0 .8rem;padding:1rem clamp(1rem,3vw,1.7rem)}
-summary{cursor:pointer;color:var(--ink);font-weight:690}
-summary::marker{color:var(--accent)}
-.case h3{margin-top:1.1rem}
-.case h4{margin:1.35rem 0 .45rem;font-size:1.1rem}
-.case h4 + p{margin-top:0}
-.case-map{margin:.85rem 0}
-.case-map dt{font-weight:700}
-.case-map dd{margin:.15rem 0 .65rem;color:var(--muted)}
-.scope-table{border-collapse:collapse;width:100%;margin:.65rem 0;font-size:.94rem;overflow-wrap:anywhere}
-.scope-table th,.scope-table td{border-bottom:1px solid var(--line);padding:.55rem .45rem;text-align:left;vertical-align:top}
-.scope-table th:first-child{width:35%}
-.case ul{padding-left:1.3rem}
-.case li{margin:.4rem 0}
-.evidence{margin-top:1.1rem;padding:1rem;background:var(--warm);border-radius:.4rem}
-.evidence p{margin:0}
-.evidence p+p{margin-top:.55rem}
-.index{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-.index li{border-bottom:1px solid var(--line);padding:.85rem 0;display:grid;gap:.25rem 1rem;grid-template-columns:minmax(14ch,27ch) 1fr}
-.index a{font-weight:650}
-.index span{color:var(--muted)}
-.note-ref{margin-inline-start:.24em;font-size:.75em;line-height:1}.note-ref a{padding:.12rem}.footnotes ol{max-width:80ch;padding-inline-start:1.4rem}.footnotes li{margin:.65rem 0}.footnotes li:target{background:var(--warm)}
-.footer{border-top:1px solid var(--line);color:var(--muted)}
-@media(max-width:640px){.wrap{width:calc(100% - 2rem)}.cards,.index li{grid-template-columns:1fr}.hero{padding-top:2.75rem}main section.wrap{padding-block:2.25rem}}
-</style>
+<meta name="description" content="Developer documentation, API onboarding, and editorial leadership case studies.">
+<title>Technical writing portfolio | Sara Elsharawy</title>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#top">Sara Elsharawy</a>
-    <nav aria-label="Portfolio navigation">
-      <a href="#confluent">Confluent case study</a><a href="#featured">Featured work</a><a href="#cases">Case studies</a><a href="#index">Project index</a><a href="#notes">Footnotes</a><a href="#contact">Contact</a>
-    </nav>
-  </div>
+<header class="top">
+<div class="shell bar"><a class="brand" href="./">Sara Elsharawy</a>
+<nav aria-label="Main"><a href="./" aria-current="page">Overview</a><a href="work.html">Case studies</a><a href="practice.html">Documentation practice</a>
+</nav>
+</div>
 </header>
-<main id="main">
-  <div class="hero" id="top">
-    <div class="wrap">
-      <h1>Technical writing portfolio</h1>
-      <p class="intro">I write documentation that helps developers authenticate, integrate, migrate, and troubleshoot. My work spans enterprise AI at IBM, payment APIs at Marqeta, and content team leadership at Manulife.</p>
-      <a class="hero-link" href="#confluent">Read my Confluent Cloud documentation proposal</a>
-    </div>
-  </div>
-
-
-  <section class="wrap" id="confluent" aria-labelledby="confluent-title">
-    <article class="feature-case">
-      <div class="case-body">
-        <p class="byline">Confluent Cloud · Independent documentation proposal</p>
-        <h2 id="confluent-title">Make the first Kafka REST request easier to verify</h2>
-        <p>A developer who has just created a Kafka cluster should be able to choose the right credential, confirm it works on the intended cluster, and troubleshoot the result before acting on a topic.</p>
-
-        <h3>Where the quickstarts disagree</h3>
-        <p>The general Cloud quickstart uses a Basic cluster. In the Kafka REST quickstart’s credential step, the CLI instructions create a cluster-scoped key while the Console instructions say to create a global key. The API key guide says global keys do not support Basic or Standard Kafka clusters. The REST quickstart also shows how to list topics much later, during cleanup. A reader following the Basic cluster path has to reconcile the key guidance before verifying their credentials.<sup class="note-ref"><a id="ref-1" href="#note-1" aria-label="Footnote 1">1</a></sup></p>
-
-        <h3>Changes to the setup workflow</h3>
-        <ol>
-          <li><strong>Align the Console and CLI paths.</strong> Lead with a Kafka key scoped to the selected cluster in both tabs. Link to the key guide for readers with more than one resource and point out the Basic and Standard limitation at the point of choice.</li>
-          <li><strong>Add a read-only checkpoint.</strong> Put a List Topics request just after credential setup. Tell readers where to get the cluster ID and which URL to use. Put the checkpoint before any topic creation or publication steps.</li>
-          <li><strong>Put recovery beside the request.</strong> Use the HTTP status to help readers decide what to check next. Link to the endpoint reference for the complete response contract.</li>
-        </ol>
-
-        <h3>Verify access to your Kafka cluster</h3>
-        <div class="evidence">
-          <p><strong>Verify access to your Kafka cluster.</strong> In the Console, open the settings for your target cluster. Copy its cluster ID and HTTPS REST endpoint. Use a Kafka API key scoped to that cluster. The account that owns the key needs permission to list topics. Save the secret in your approved credential store. In the request, use the Kafka REST host and encode the key ID and secret for HTTP Basic authentication.</p>
-        </div>
-        <pre><code>GET /kafka/v3/clusters/{cluster_id}/topics
-Host: {Kafka REST host}
-Authorization: Basic {encoded key and secret}</code></pre>
-        <table>
-          <thead><tr><th scope="col">Response</th><th scope="col">What to check</th></tr></thead>
-          <tbody>
-            <tr><td><code>200</code></td><td>The request succeeded. Confirm the cluster ID and look for your topic in the response. A new cluster can return an empty list.</td></tr>
-            <tr><td><code>401</code></td><td>Check that the key and secret belong together and that the key applies to the cluster in the URL.</td></tr>
-            <tr><td><code>403</code></td><td>Check whether the user or service account behind the key has permission to list topics on that cluster. Ask a cluster administrator if access needs to change.</td></tr>
-          </tbody>
-        </table>
-
-        <h3>How I would validate it</h3>
-        <p>I’d work with Engineering to check the Console and CLI instructions on a Basic cluster and verify the expected responses in a test environment. Then I’d give first-time users the same task with the current and proposed instructions. I’d record whether they reached their first successful list request unaided, where they chose the wrong key, and whether they could recover from an authentication or authorization error.</p>
-        <p>I reviewed the public documentation and the List Topics reference. The sample request and validation plan are proposed.<sup class="note-ref"><a id="ref-2" href="#note-2" aria-label="Footnote 2">2</a></sup></p>
-        <p><a href="https://docs.confluent.io/cloud/current/get-started/index.html">Cloud quickstart</a> · <a href="https://docs.confluent.io/cloud/current/kafka-rest/krest-qs.html">Kafka REST quickstart</a> · <a href="https://docs.confluent.io/cloud/current/security/authenticate/workload-identities/service-accounts/api-keys/overview.html">API key guidance</a> · <a href="https://docs.confluent.io/cloud/current/ccloud/list-kafka-topics/">List Topics reference</a></p>
-        <p><a href="#ibm-api">See my related IBM authentication project</a></p>
-      </div>
-    </article>
-  </section>
-
-  <section class="wrap" id="featured" aria-labelledby="featured-title">
-    <h2 class="section-title" id="featured-title">Featured work</h2>
-    <div class="cards">
-      <article class="card">
-        <p class="tags">IBM · API onboarding</p>
-        <h3>From credentials to the first successful API call</h3>
-        <p>I observed a developer hit a 401 and rewrote the authentication workflow around the sequence of requests.</p>
-        <a class="link" href="#ibm-api">Read the authentication case</a>
-      </article>
-      <article class="card">
-        <p class="tags">Marqeta · Banking and money movement APIs</p>
-        <h3>Documenting a unified payments service</h3>
-        <p>I own documentation strategy for Accounts &amp; Money Movement and lead the API specifications, guides, and reference for the Commercial Payments launch. I designed how developers navigate between the new service and shared workflows.</p>
-        <a class="link" href="#marqeta-launch">Read the commercial payments case</a>
-      </article>
-      <article class="card">
-        <p class="tags">IBM · Enterprise documentation</p>
-        <h3>Documentation across the software lifecycle</h3>
-        <p>Published examples include installation guidance, evaluation metrics, release notes, and known issues.</p>
-        <a class="link" href="#ibm-docs">Browse IBM documentation samples</a>
-      </article>
-      <article class="card">
-        <p class="tags">Manulife · Team leadership</p>
-        <h3>Editorial standards a team could reuse</h3>
-        <p>I managed two content designers and built shared intake, review, and style guidance for banking and insurance work.</p>
-        <a class="link" href="#team">Read the team standards case</a>
-      </article>
-    </div>
-  </section>
-
-  <section class="wrap" id="cases" aria-labelledby="cases-title">
-    <h2 class="section-title" id="cases-title">Case studies</h2>
-    <details class="case" id="ibm-api" open>
-      <summary>IBM · watsonx API authentication</summary>
-      <div class="case-body">
-        <h3>From credentials to the first successful API call</h3>
-        <p>I shadowed a developer working through the reference. The necessary credential information was available across the docs, but the sequence was hard to reconstruct. The first request returned HTTP <code>401</code>.</p>
-        <p>I split the IBM Cloud and Cloud Pak for Data paths so each reader could follow the steps for their deployment. In the cloud path, I explained how to exchange the API key for an IAM access token and how to use the token with the project context. I added request and response examples, an authentication error case, and guidance on token refresh.</p>
-        <div class="evidence"><p><strong>Validation.</strong> I reviewed the flow with Engineering and aligned the terminology with the product interface.</p></div>
-      </div>
-    </details>
-    <details class="case" id="marqeta-launch" open>
-      <summary>Marqeta · Accounts &amp; Money Movement and Commercial Payments</summary>
-      <div class="case-body">
-        <h3>Give the new payments service a clear entry point</h3>
-        <p>I own documentation strategy and information architecture for Marqeta’s Accounts &amp; Money Movement area. On the Information Development team, I lead documentation for the new Commercial Payments service, from preparing API specifications with Engineering and Product to developing guides and API reference. The public announcement describes how Marqeta is bringing card and non-card payments together on one platform.<sup class="note-ref"><a id="ref-3" href="#note-3" aria-label="Footnote 3">3</a></sup></p>
-
-        <h4>Navigation for new and existing integrations</h4>
-        <p>A developer adopting Commercial Payments needs a clear place to start. A developer already using Accounts &amp; Money Movement needs to find familiar workflows and see where the new service changes their integration. I designed three entry points around those needs.</p>
-        <dl class="case-map">
-          <dt>Accounts &amp; Money Movement guides</dt>
-          <dd>Keep existing entry points for shared workflows. Update the relevant guidance and connect readers to the new service where their next step differs.</dd>
-          <dt>Commercial Payments guides</dt>
-          <dd>Give the new service a dedicated landing page and group the guides by developer task. Prioritize the workflows developers need for the first release and review later coverage as features become available.</dd>
-          <dt>API reference</dt>
-          <dd>Organize the reference by API resource and operation. Link each guide to the relevant reference entries for fields, behavior, and errors.</dd>
-        </dl>
-
-        <h4>Documentation scope</h4>
-        <table class="scope-table">
-          <thead><tr><th scope="col">Area</th><th scope="col">Scope</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Commercial Payments guides</th><td>About 36 pages across 12 topic groups, plus a landing page.</td></tr>
-            <tr><th scope="row">Accounts &amp; Money Movement guides</th><td>Four pages in the restructure. One new landing page, one updated page, and two retained pages.</td></tr>
-            <tr><th scope="row">API reference</th><td>Three new areas covering counterparties, payment instruments, and money transfers. Eight updates across existing areas, including balances, event types, errors, idempotency, ACH, and cards.</td></tr>
-          </tbody>
-        </table>
-
-        <h4>Release preparation</h4>
-        <p>I partnered with Engineering and Product on API naming, endpoint scope, and the order in which the guides should be ready. I marked topics that depended on product or compliance decisions and identified proposed naming changes that needed Engineering and Product approval. I also built an onboarding checklist for new specifications, developed an API playground workflow backed by the specs, and audited specifications against the style guide.</p>
-
-        <h4>Proposed measures</h4>
-        <p>I’d test whether new developers can find the right guide and complete an integration task, and whether existing customers can identify what changes for their setup. I’d use search success and recurring support questions to spot where the navigation or guidance still needs work.</p>
-
-        <div class="evidence"><p><strong>Public product context.</strong> <a href="https://www.marqeta.com/platform/accounts-money-movement">Accounts &amp; Money Movement</a> · <a href="https://www.marqeta.com/payment-solutions/commercial">Commercial Payment Solutions</a> · <a href="https://www.marqeta.com/blog/marqeta-unifies-card-and-non-card-payments-on-a-single-platform">Platform announcement</a></p><p><a href="https://saraelsh13.github.io/content-design/marqeta.html">Read the related API migration case</a> or <a href="https://saraelsh13.github.io/content-design/incident.html">see my approach to customer-facing incident reports</a>.</p></div>
-      </div>
-    </details>
-    <details class="case" id="ibm-docs">
-      <summary>IBM · Published docs, navigation, and release coverage</summary>
-      <div class="case-body">
-        <h3>Support the decisions readers make at each stage</h3>
-        <p>I designed navigation and wrote technical content for installing, upgrading, administering, evaluating, and troubleshooting enterprise software. In AI governance, I wrote release coverage and metric reference material, including Drift v2 and multilingual evaluation. I also piloted a process for flagging older pages for review.</p>
-        <p>I used <cite>Developing Quality Technical Information</cite> (DQTI) to check whether readers could complete tasks with accurate, complete guidance. Across cloud and on-premises releases, I mapped workflows through the user interface, command line, YAML configuration, and runtime behavior. I tested tasks with engineers and asked Support where readers needed better recovery guidance.</p>
-        <ul>
-          <li><a href="https://www.ibm.com/docs/en/software-hub/5.1.x?topic=replication-installing">Install Data Replication in IBM Software Hub</a> · installation guidance</li>
-          <li><a href="https://www.ibm.com/docs/en/watsonx/saas?topic=models-evaluation-metrics">watsonx evaluation metrics</a> · reference</li>
-          <li><a href="https://www.ibm.com/docs/en/watsonx/w-and-w/2.2.0?topic=new-watsonxgovernance">What’s new in watsonx.governance</a> · release documentation</li>
-          <li><a href="https://www.ibm.com/docs/en/cloud-paks/cp-data/5.0.x?topic=issues-analytics-engine-powered-by-apache-spark">Known issues for Analytics Engine powered by Apache Spark</a> · troubleshooting</li>
-          <li><a href="https://www.ibm.com/docs/en/software-hub/5.1.x?topic=services-watsonxgovernance">watsonx.governance in IBM Software Hub</a> · service collection</li>
-          <li><a href="https://www.ibm.com/docs/en/software-hub/5.1.x?topic=services-analytics-engine-powered-by-apache-spark">Analytics Engine powered by Apache Spark</a> · service collection</li>
-          <li><a href="https://www.ibm.com/docs/en/cloud-paks/cp-data/5.0.x?topic=services-rstudio-server-runtimes">RStudio Server Runtimes</a> · runtime documentation</li>
-          <li><a href="https://www.ibm.com/docs/en/watsonx/w-and-w/2.2.0?topic=data-connectors">Connectors for projects and catalogs</a> · usage guidance</li>
-          <li><a href="https://www.ibm.com/docs/en/watsonx/w-and-w/2.2.0?topic=new-execution-engine-apache-hadoop">What’s new for Execution Engine for Apache Hadoop</a> · release documentation</li>
-          <li><a href="https://saraelsh13.github.io/content-design/ibm-docs.html">More published contributions and the navigation case</a> · portfolio</li>
-        </ul>
-      </div>
-    </details>
-    <details class="case" id="ai">
-      <summary>IBM · AI evaluation and monitoring guidance</summary>
-      <div class="case-body">
-        <h3>Explain detector inputs and monitoring results</h3>
-        <p>For the watsonx.governance detector playground, I wrote input examples, detector definitions, and interface guidance. For groundedness, I paired a policy with a sample response so practitioners could see how the two inputs relate before running a test. I checked terminology against backend schemas, maintained shared definitions in GitHub, and tested changes with Design and Engineering.</p>
-        <p>For agent monitoring, I structured how readers move from an event summary to its trigger, severity, supporting evidence, and next action.</p>
-        <p><a href="https://saraelsh13.github.io/content-design/ibm-detectors.html">Detector playground case</a> · <a href="https://saraelsh13.github.io/content-design/ibm-monitoring.html">Agent monitoring case</a></p>
-      </div>
-    </details>
-    <details class="case" id="team">
-      <summary>Manulife · People leadership and editorial standards</summary>
-      <div class="case-body">
-        <h3>Record product decisions for writers and reviewers</h3>
-        <p>As Content Experience Lead, I managed two content designers across banking and insurance. I created intake templates that captured the customer task, business rules, and technical context. I also developed a style guide and component guidance and recorded why the team chose a term or pattern, where it applied, and how to carry it into translation and implementation.</p>
-        <p>In the mortgage prepayment flow, what a label could promise depended on whether the customer was reviewing a choice, submitting a payment, or seeing that a payment had been applied. I worked with Product, Design, Engineering, Accessibility, and Legal to translate those distinctions into guidance the team could reuse.</p>
-        <p><a href="https://saraelsh13.github.io/content-design/mortgage.html">Mortgage prepayment case</a> · <a href="https://saraelsh13.github.io/content-design/content-systems.html">Style guides and content models</a></p>
-      </div>
-    </details>
-    <details class="case" id="cohere">
-      <summary>Cohere · Independent editorial strategy and writing</summary>
-      <div class="case-body">
-        <h3>Connect launch claims to technical evaluation</h3>
-        <p>For an independent editorial exercise based on Cohere’s public materials, I audited product claims, mapped reader decisions, and developed a working glossary, mini style guide, and publishing plan. A proposed Rerank guide connects the launch story to a developer’s evaluation decision. A simulated migration edit shows how I give developmental feedback and record questions for technical review.</p>
-        <p><a href="https://saraelsh13.github.io/content-design/editorial.html">Editorial strategy</a> · <a href="https://saraelsh13.github.io/content-design/editorial-audit.html">Source audit</a> · <a href="https://saraelsh13.github.io/content-design/rerank.html">Rerank writing sample</a> · <a href="https://saraelsh13.github.io/content-design/editorial-peer-review.html">Simulated peer review</a></p>
-      </div>
-    </details>
-    <details class="case" id="samples">
-      <summary>Independent writing samples · API and SDK documentation</summary>
-      <div class="case-body">
-        <h3>Guide developers from setup to evaluation</h3>
-        <p>These portfolio prototypes draw on public IBM OpenScale materials. The API sample organizes setup around the resources a developer needs, the dependencies between them, and how to go from creating a monitor to reviewing the evaluation. The SDK sample builds a prompt-monitoring workflow around what parameters mean, what to save from the response, and how to tell that setup succeeded.</p>
-        <div class="evidence"><p><strong>Example of a success check.</strong> Capture the monitor instance ID after creation. The guide then tells the reader where that ID is used and what a completed evaluation should produce.</p></div>
-        <p><a href="https://saraelsh13.github.io/content-design/developer-experience.html">Developer documentation approach</a></p>
-      </div>
-    </details>
-  </section>
-
-  <section class="wrap" id="index" aria-labelledby="index-title">
-    <h2 class="section-title" id="index-title">Project index</h2>
-    <ul class="index">
-      <li><a href="https://saraelsh13.github.io/content-design/content-intake.html">Content intake and templates</a><span>Stakeholder briefs, shared decisions, and release checks.</span></li>
-      <li><a href="https://saraelsh13.github.io/content-design/content-operations.html">Content operations research</a><span>A five-team workflow study and a proposed pilot for intake and handoffs.</span></li>
-      <li><a href="https://saraelsh13.github.io/content-design/ai-language.html">Ethical AI language at IBM</a><span>Research and writing guidance for describing agent behavior and capabilities.</span></li>
-      <li><a href="https://saraelsh13.github.io/content-design/manulife-content.html">Manulife digital banking and public web</a><span>Subaccounts, dashboards, and conversational guidance.</span></li>
-      <li><a href="https://saraelsh13.github.io/content-design/bmo-accessibility.html">BMO accessible account access</a><span>Accessible labels, bilingual specifications, validation, and recovery.</span></li>
-      <li><a href="https://saraelsh13.github.io/content-design/work.html">Full content design portfolio</a><span>Additional case studies, published writing, and research.</span></li>
-    </ul>
-  </section>
-
-  <section class="wrap footnotes" id="notes" aria-labelledby="notes-title">
-    <h2 class="section-title" id="notes-title">Editorial standards and footnotes</h2>
-    <p class="case-body">I applied the nine quality characteristics in <cite>Developing Quality Technical Information</cite><sup class="note-ref"><a id="ref-4" href="#note-4" aria-label="Footnote 4">4</a></sup> and used IBM’s published guidance on content quality, style, and accessibility.<sup class="note-ref"><a id="ref-5" href="#note-5" aria-label="Footnote 5">5</a></sup></p>
-    <ol>
-      <li id="note-1">Confluent. <a href="https://docs.confluent.io/cloud/current/get-started/index.html">Quick Start for Confluent Cloud</a>, <a href="https://docs.confluent.io/cloud/current/kafka-rest/krest-qs.html">Kafka REST API Quick Start</a>, and <a href="https://docs.confluent.io/cloud/current/security/authenticate/workload-identities/service-accounts/api-keys/overview.html">Use API Keys to Authenticate to Confluent Cloud</a>. These pages document cluster setup, credential creation, and global key limitations. <a href="#ref-1" aria-label="Return to footnote 1 reference">Return</a></li>
-      <li id="note-2">Confluent. <a href="https://docs.confluent.io/cloud/current/ccloud/list-kafka-topics/">List Topics</a>. Public API reference for the operation and response codes. <a href="#ref-2" aria-label="Return to footnote 2 reference">Return</a></li>
-      <li id="note-3">Marqeta. <a href="https://www.marqeta.com/blog/marqeta-unifies-card-and-non-card-payments-on-a-single-platform">Marqeta unifies card and non-card payments on a single platform</a>. Public launch context. <a href="#ref-3" aria-label="Return to footnote 3 reference">Return</a></li>
-      <li id="note-4"><a href="https://www.pearson.com/en-gb/subject-catalog/p/developing-quality-technical-information-a-handbook-for-writers-and-editors/P200000000159?view=educator"><cite>Developing Quality Technical Information: A Handbook for Writers and Editors</cite>, 3rd ed.</a>, IBM Press. <a href="https://ptgmedia.pearsoncmg.com/images/9780133118971/samplepages/9780133118971.pdf#page=38">Quality characteristics table (PDF)</a>. <a href="#ref-4" aria-label="Return to footnote 4 reference">Return</a></li>
-      <li id="note-5">IBM. <a href="https://www.ibm.com/docs/en/technical-content?topic=standards-content-quality">Content Quality</a>, <a href="https://www.ibm.com/docs/en/technical-content?topic=standards-style">IBM Style</a>, and <a href="https://www.ibm.com/able/requirements/requirements/">IBM Accessibility Requirements</a>. <a href="#ref-5" aria-label="Return to footnote 5 reference">Return</a></li>
-    </ol>
-  </section>
+<main id="main" tabindex="-1">
+<header class="hero" id="top">
+<div class="shell">
+<p class="eyebrow">Sara Elsharawy · Technical writing portfolio</p>
+<h1>Documentation for developers building on complex platforms</h1>
+<p class="lede">Explore how I find where people get stuck, turn technical constraints into guidance, and check whether the documentation supports the task.</p>
+<div class="hero-actions"><a class="button" href="confluent.html">Read the Confluent proposal</a><a href="work.html">Browse all case studies</a>
+</div>
+</div>
+</header>
+<div class="shell section" id="featured">
+<section id="cases" aria-labelledby="featured-title">
+<h2 id="featured-title">Start with a case study</h2>
+<div class="cards">
+<article class="card" id="confluent">
+<p class="eyebrow">Confluent Cloud · Independent proposal</p>
+<h3><a href="confluent.html">Verify a first Kafka REST request</a>
+</h3>
+<p>Resolve conflicting credential instructions and add a read-only success check.</p>
+</article>
+<article class="card" id="ibm-api">
+<p class="eyebrow">IBM · Professional case study</p>
+<h3><a href="ibm-api.html">Onboard developers to the watsonx API</a>
+</h3>
+<p>Turn scattered credential instructions into a deployment-specific path to a first request.</p>
+</article>
+<article class="card" id="marqeta-launch">
+<p class="eyebrow">Marqeta · Professional case study</p>
+<h3><a href="marqeta-launch.html">Organize documentation for a unified payments API</a>
+</h3>
+<p>Give new integrations a clear starting point while preserving access to shared workflows.</p>
+</article>
+</div>
+</section>
+</div>
+<div class="shell section">
+<section id="index" aria-labelledby="index-title">
+<h2 id="index-title">Explore more work</h2>
+<div class="cards">
+<article class="card" id="ibm-docs">
+<p class="eyebrow">IBM · Published samples</p>
+<h3><a href="ibm-docs.html">Write and maintain enterprise product documentation</a>
+</h3>
+<p>Trace installation, evaluation, release, and troubleshooting guidance to public examples.</p>
+</article>
+<article class="card" id="ai">
+<p class="eyebrow">IBM · Professional case study</p>
+<h3><a href="ai.html">Explain AI evaluation and monitoring</a>
+</h3>
+<p>Connect detector inputs, model evidence, and the next step in the product.</p>
+</article>
+<article class="card" id="team">
+<p class="eyebrow">Manulife · Professional case study</p>
+<h3><a href="team.html">Build editorial standards a team can reuse</a>
+</h3>
+<p>Carry product rules from intake through interface copy, review, and translation.</p>
+</article>
+<article class="card" id="cohere">
+<p class="eyebrow">Cohere · Independent editorial exercise</p>
+<h3><a href="cohere.html">Connect launch claims to technical evaluation</a>
+</h3>
+<p>Audit claims, plan an evaluation guide, and demonstrate technical peer review.</p>
+</article>
+<article class="card" id="samples">
+<p class="eyebrow">OpenScale · Independent writing prototypes</p>
+<h3><a href="samples.html">Turn API and SDK reference into task guides</a>
+</h3>
+<p>Show how prerequisites, dependencies, and success checks fit into a developer workflow.</p>
+</article>
+</div>
+</section>
+</div>
+<section class="shell section" id="notes" aria-labelledby="method-title">
+<h2 id="method-title">How I work</h2>
+<p class="lede">Follow my process from task discovery and source review through drafting, validation, release, and maintenance.</p>
+<p><a href="practice.html">Read the documentation practice and standards</a>
+</p>
+</section>
+<div id="contact">
+</div>
 </main>
-<footer class="footer" id="contact">
-  <div class="wrap"><strong>Sara Elsharawy</strong><nav aria-label="Contact links"><a href="mailto:saraelsh13@gmail.com">Email</a><a href="https://www.linkedin.com/in/saraelsharawy/">LinkedIn</a><a href="https://www.credly.com/users/sara-elsharawy">Credentials</a></nav></div>
+<script src="legacy-links.js" defer></script>
+<footer>
+<div class="shell footer-inner"><strong>Sara Elsharawy</strong>
+<nav aria-label="Contact and credentials"><a href="mailto:saraelsh13@gmail.com">Email Sara</a><a href="https://www.linkedin.com/in/saraelsharawy/">LinkedIn</a><a href="https://www.credly.com/users/sara-elsharawy">Credentials</a>
+</nav>
+</div>
 </footer>
-<script>
-function revealLinkedCase() {
-  const destination = document.getElementById(location.hash.slice(1));
-  if (destination instanceof HTMLDetailsElement && !destination.open) {
-    destination.open = true;
-    destination.scrollIntoView();
-  }
-}
-addEventListener("hashchange", revealLinkedCase);
-revealLinkedCase();
-</script>
 </body>
 </html>
