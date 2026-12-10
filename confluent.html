@@ -52,7 +52,7 @@
 <ul>
 <li><a href="#problem">Where the quickstarts disagree</a>
 </li>
-<li><a href="#decision">Changes to the workflow</a>
+<li><a href="#decision">How I decided what to update</a>
 </li>
 <li><a href="#sample">Proposed quickstart excerpt</a>
 </li>
@@ -70,12 +70,14 @@
 <p>A developer who follows the Basic cluster path needs to reconcile those instructions before they can verify credentials. The REST quickstart already lists topics in Step 3, before creating a topic in Step 4. I would keep that sequence and explain what a successful response tells the developer.</p>
 </section>
 <section id="decision" aria-labelledby="decision-title">
-<h2 id="decision-title">Changes to the workflow</h2>
+<h2 id="decision-title">How I decided what to update</h2>
+<p>I traced one task through the public docs: a developer starts with a Basic cluster, creates credentials, and tries to list topics. At each step I asked what decision the reader had to make, which source explained the product behavior, and where the answer would help them act.</p>
 <ol>
-<li>For Basic and Standard clusters, align both paths around a key scoped to the target Kafka cluster. Keep the compatibility rule in the API key guide and link to it from both paths.</li>
-<li>Keep List Topics in its current position and tell readers how to recognize success, including when the list is empty.</li>
-<li>Put authentication and authorization recovery next to the response, with a link to the full API reference.</li>
+<li><strong>Correct the instruction where the paths diverge.</strong> I compared the Console and CLI steps against the <a href="#note-1">API key guide</a>. The cluster type determines which key works, so I would state the Basic and Standard requirement before key creation and add a short hint at <strong>Resource scope</strong>. The full compatibility rules can stay in the guide, where a maintainer can update them in one place.</li>
+<li><strong>Keep the step that already works.</strong> The REST quickstart already asks readers to list topics before creating one. What would a developer conclude if the list came back empty? I would keep the request in place and explain the expected result beside it: HTTP <code>200</code> with an empty list is a successful read.</li>
+<li><strong>Give each failure a next action.</strong> I checked the <a href="#note-3">List Topics reference</a> to distinguish authentication from authorization errors. I would put a credential check beside <code>401</code> and a permissions check beside <code>403</code>, then link to the reference for the full response details.</li>
 </ol>
+<p>The source comparison identifies what needs an edit. Before release, I would <a href="#validation">verify the workflow with Engineering and test the revised instructions with first-time users</a>.</p>
 </section>
 <section id="sample" aria-labelledby="sample-title">
 <h2 id="sample-title">Proposed quickstart excerpt</h2>
